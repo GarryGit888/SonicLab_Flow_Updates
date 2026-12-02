@@ -1,47 +1,44 @@
 {
-  "version": "0.7.8",
+  "version": "0.7.9",
   "distributionMode": "installers-only",
   "notes": [
-    "新增插件中心和歌单导入能力，支持安装、启用、停用和卸载本地插件。",
-    "新增网易云歌单导入和手动确认匹配，可将导入结果保存为播放列表。",
-    "新增底栏帮助中心入口，集中提供功能更新、反馈、官网和帮助文档。",
-    "修复 DEV 与正式版同时启动时可能反复报错或停留在加载页的问题。",
-    "修复损坏的封面缓存持续显示破图的问题。",
-    "修复单曲搜索结果循环播放结束后无法继续播放的问题。",
-    "修复 Resolve 导入超时后界面等待过久的问题。",
-    "优化连续操作下的数据库写入协调，减少文件、标签、回收站和播放列表操作互相阻塞。",
-    "优化退出时的后台任务停止和数据库收尾，降低退出后残留进程与数据库锁冲突。",
-    "优化顶部工具栏、播放列表详情和插件窗口的操作布局。"
+    "新建 0.7.9 开发分支，当前 DEV 窗口与后端版本显示统一为 0.7.9。",
+    "修复健康探针长时间卡住时仍显示后端已就绪的问题。",
+    "修复播放列表等数据约束冲突被误报为数据库不可用的问题。",
+    "优化健康探针超时后的恢复流程，减少后端卡住后需要手动重启的情况。",
+    "优化数据库错误分类，约束冲突会返回明确的冲突状态。",
+    "优化连续目录导航的请求调度，过多的旧读取会快速返回并等待下一次操作。",
+    "优化后端恢复和关闭阶段的目录读取调度，避免短暂异常后目录浏览持续显示繁忙。"
   ],
   "mandatory": false,
   "channels": {
     "mac_arm64": {
-      "version": "0.7.8",
-      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.8/SonicLab_Flow_v0.7.8_mac_arm64_installer.dmg",
-      "sha256": "2015d0eff6117fa2e05bfd2ddd760599a3334df85ae1f0634501fa8193ab92f1",
-      "file": "SonicLab_Flow_v0.7.8_mac_arm64_installer.dmg",
+      "version": "0.7.9",
+      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_mac_arm64_installer.dmg",
+      "sha256": "ff7b6ab9fade065447d1240947ade59a7abda107c1c8ff379d4c6a8138a9a3f9",
+      "file": "SonicLab_Flow_v0.7.9_mac_arm64_installer.dmg",
       "packageType": "dmg",
-      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.8/SonicLab_Flow_v0.7.8_mac_arm64_update.zip",
-      "zipSha256": "682d8b078081a6bbf97f7c016e4e80efb6d0b5c4dcbe6d09bf16e9067c447578"
+      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_mac_arm64_update.zip",
+      "zipSha256": "5e3924c22340a6826efdc8c241d42704e439abfdfe46d901bd17ccc601fa0c32"
     },
     "mac_x64": {
-      "version": "0.7.8",
-      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.8/SonicLab_Flow_v0.7.8_intel_mac_installer.dmg",
-      "sha256": "c466063ee8607bdb57c97e6fbc4fb0b959cedf58cc4b55a6c656bc06650eef42",
-      "file": "SonicLab_Flow_v0.7.8_intel_mac_installer.dmg",
+      "version": "0.7.9",
+      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_intel_mac_installer.dmg",
+      "sha256": "3c63684741bb89fd5b54712f3d658c0dde7dec81b0fe69257f46b7c6c8e8355f",
+      "file": "SonicLab_Flow_v0.7.9_intel_mac_installer.dmg",
       "packageType": "dmg",
-      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.8/SonicLab_Flow_v0.7.8_intel_mac_update.zip",
-      "zipSha256": "ba9add2d9f634823cf3002db51e2ddb26a4457838238454cbea0f14bfa16bca3"
+      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_intel_mac_update.zip",
+      "zipSha256": "841f0104355d55210d4e6db2d9e89634abefe38316f164dd33fe7da0b4e2b673"
     },
     "win_x64": {
-      "version": "0.7.7",
-      "url": "https://cnb.cool/garrykai/SonicLab_Flow_Updates/-/releases/download/v0.7.7/SonicLab_Flow_v0.7.7_windows_setup.exe",
-      "sha256": "e14c64982f5eafc68046c8d7b4383794fddcf67c4ac95abdaf72011ea90e11c7",
-      "file": "SonicLab_Flow_v0.7.7_windows_setup.exe",
+      "version": "0.7.9",
+      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_windows_setup.exe",
+      "sha256": "00f1430f54bf50473fdfb22c23295df94f33c4d7ba18f660c997847f19f3b902",
+      "file": "SonicLab_Flow_v0.7.9_windows_setup.exe",
       "packageType": "exe",
-      "zipUrl": "https://cnb.cool/garrykai/SonicLab_Flow_Updates/-/releases/download/v0.7.7/SonicLab_Flow_v0.7.7_windows_update.zip",
-      "zipSha256": "657e7fbfeea2286bbbeea8dd49e5abde2b1fa40e87953b56349d26720eb097a7"
+      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_windows_update.zip",
+      "zipSha256": "d5c47d5bc2b2d92480169fb351ddaa286d81254dda1240e560cf617522341ead"
     }
   },
-  "publishedAt": "2026-11-26T07:50:27Z"
+  "publishedAt": "2026-12-02T04:28:08Z"
 }
