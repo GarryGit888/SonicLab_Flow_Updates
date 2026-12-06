@@ -1,44 +1,42 @@
 {
-  "version": "0.7.9",
+  "version": "0.8.1",
   "distributionMode": "installers-only",
   "notes": [
-    "新建 0.7.9 开发分支，当前 DEV 窗口与后端版本显示统一为 0.7.9。",
-    "修复健康探针长时间卡住时仍显示后端已就绪的问题。",
-    "修复播放列表等数据约束冲突被误报为数据库不可用的问题。",
-    "优化健康探针超时后的恢复流程，减少后端卡住后需要手动重启的情况。",
-    "优化数据库错误分类，约束冲突会返回明确的冲突状态。",
-    "优化连续目录导航的请求调度，过多的旧读取会快速返回并等待下一次操作。",
-    "优化后端恢复和关闭阶段的目录读取调度，避免短暂异常后目录浏览持续显示繁忙。"
+    "修复高频收藏、Flag、试听状态和工作区设置保存互相挤占请求资源的问题。",
+    "修复数据库繁忙时同一写入重复回退，导致锁等待进一步放大的问题。",
+    "优化元数据恢复与后台索引写入，减少长时间占用数据库写锁的情况。",
+    "优化封面加载与本地连接复用，减少无封面素材的重复请求。",
+    "优化目录自动同步的触发间隔，降低集中扫描时对其他操作的影响。"
   ],
   "mandatory": false,
   "channels": {
     "mac_arm64": {
-      "version": "0.7.9",
-      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_mac_arm64_installer.dmg",
-      "sha256": "ff7b6ab9fade065447d1240947ade59a7abda107c1c8ff379d4c6a8138a9a3f9",
-      "file": "SonicLab_Flow_v0.7.9_mac_arm64_installer.dmg",
+      "version": "0.8.1",
+      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_mac_arm64_installer.dmg",
+      "sha256": "87d486c82ac29f67489ce2282414d1d5f93f725efb4ae70ef48397fb6cbde53e",
+      "file": "SonicLab_Flow_v0.8.1_mac_arm64_installer.dmg",
       "packageType": "dmg",
-      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_mac_arm64_update.zip",
-      "zipSha256": "5e3924c22340a6826efdc8c241d42704e439abfdfe46d901bd17ccc601fa0c32"
+      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_mac_arm64_update.zip",
+      "zipSha256": "4b5ee172beaf4c2d3e04579d4bf621b555584460d6ca98cc1c5e2cbdd2b8a0fb"
     },
     "mac_x64": {
-      "version": "0.7.9",
-      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_intel_mac_installer.dmg",
-      "sha256": "3c63684741bb89fd5b54712f3d658c0dde7dec81b0fe69257f46b7c6c8e8355f",
-      "file": "SonicLab_Flow_v0.7.9_intel_mac_installer.dmg",
+      "version": "0.8.1",
+      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_intel_mac_installer.dmg",
+      "sha256": "5c3e3a731f4bbb1f1b6ddb03e1e4ca85c7ee9e8c4bd7bf57259ce53b205bab85",
+      "file": "SonicLab_Flow_v0.8.1_intel_mac_installer.dmg",
       "packageType": "dmg",
-      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_intel_mac_update.zip",
-      "zipSha256": "841f0104355d55210d4e6db2d9e89634abefe38316f164dd33fe7da0b4e2b673"
+      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_intel_mac_update.zip",
+      "zipSha256": "7800561c3e95f70372b185d8cdb486aa9b810b52d4bd0c74c21e7d8ee30a4180"
     },
     "win_x64": {
       "version": "0.7.9",
-      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_windows_setup.exe",
+      "url": "https://cnb.cool/garrykai/SonicLab_Flow_Updates/-/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_windows_setup.exe",
       "sha256": "00f1430f54bf50473fdfb22c23295df94f33c4d7ba18f660c997847f19f3b902",
       "file": "SonicLab_Flow_v0.7.9_windows_setup.exe",
       "packageType": "exe",
-      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_windows_update.zip",
+      "zipUrl": "https://cnb.cool/garrykai/SonicLab_Flow_Updates/-/releases/download/v0.7.9/SonicLab_Flow_v0.7.9_windows_update.zip",
       "zipSha256": "d5c47d5bc2b2d92480169fb351ddaa286d81254dda1240e560cf617522341ead"
     }
   },
-  "publishedAt": "2026-12-02T04:28:08Z"
+  "publishedAt": "2026-12-06T15:13:03Z"
 }
