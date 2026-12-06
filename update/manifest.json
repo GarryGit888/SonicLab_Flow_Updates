@@ -12,20 +12,20 @@
   "channels": {
     "mac_arm64": {
       "version": "0.8.1",
-      "url": "https://cnb.cool/garrykai/SonicLab_Flow_Updates/-/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_mac_arm64_installer.dmg",
+      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_mac_arm64_installer.dmg",
       "sha256": "87d486c82ac29f67489ce2282414d1d5f93f725efb4ae70ef48397fb6cbde53e",
       "file": "SonicLab_Flow_v0.8.1_mac_arm64_installer.dmg",
       "packageType": "dmg",
-      "zipUrl": "https://cnb.cool/garrykai/SonicLab_Flow_Updates/-/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_mac_arm64_update.zip",
+      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_mac_arm64_update.zip",
       "zipSha256": "4b5ee172beaf4c2d3e04579d4bf621b555584460d6ca98cc1c5e2cbdd2b8a0fb"
     },
     "mac_x64": {
       "version": "0.8.1",
-      "url": "https://cnb.cool/garrykai/SonicLab_Flow_Updates/-/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_intel_mac_installer.dmg",
+      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_intel_mac_installer.dmg",
       "sha256": "5c3e3a731f4bbb1f1b6ddb03e1e4ca85c7ee9e8c4bd7bf57259ce53b205bab85",
       "file": "SonicLab_Flow_v0.8.1_intel_mac_installer.dmg",
       "packageType": "dmg",
-      "zipUrl": "https://cnb.cool/garrykai/SonicLab_Flow_Updates/-/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_intel_mac_update.zip",
+      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.1/SonicLab_Flow_v0.8.1_intel_mac_update.zip",
       "zipSha256": "7800561c3e95f70372b185d8cdb486aa9b810b52d4bd0c74c21e7d8ee30a4180"
     },
     "win_x64": {
@@ -38,5 +38,5 @@
       "zipSha256": "335d558ab2823177622be610b288cc2df028b528a1839f0246e5cae9d4b36def"
     }
   },
-  "publishedAt": "2026-12-06T15:46:22Z"
+  "publishedAt": "2026-12-06T15:49:35.606Z"
 }
