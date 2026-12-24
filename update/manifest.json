@@ -1,42 +1,45 @@
 {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "distributionMode": "installers-only",
   "notes": [
-    "修复文件读取通道繁忙时错误显示为服务器故障的问题，应用会保留可重试状态。",
-    "修复资源组和声音项目读取时反复初始化数据库结构的问题。",
-    "优化 FreeSound 搜索、详情、波形、波形图和试听请求，减少外部请求对主界面的影响。",
-    "优化更新检查、更新下载和安装准备流程，降低更新操作对其他功能的影响。",
-    "优化单文件和批量重新分析任务，减少重型任务占用普通请求资源。"
+    "修复特定情况下自定义素材库的标签读取或写入位置不正确的问题。",
+    "修复启动过程中并发修改数据库名称可能丢失的问题。",
+    "改进旧素材库和备份数据的恢复流程。",
+    "优化大型文件夹的扫描和同步效率。",
+    "更新启动画面，展示新版产品界面。",
+    "优化安装包体积，减少下载所需空间。",
+    "Mac 安装包尚未签名和公证，首次打开时 macOS 可能显示安全提示。",
+    "Windows 安装包在 macOS 上交叉构建，Windows 实机安装和自动更新验证尚未完成。"
   ],
   "mandatory": false,
   "channels": {
     "mac_arm64": {
-      "version": "0.8.2",
-      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.2/SonicLab_Flow_v0.8.2_mac_arm64_installer.dmg",
-      "sha256": "8b60ed7929dee1e63d3594825e02d85aff35c60f88f91011140831e7b2a1479b",
-      "file": "SonicLab_Flow_v0.8.2_mac_arm64_installer.dmg",
+      "version": "0.8.3",
+      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.3/SonicLab_Flow_v0.8.3_mac_arm64_installer.dmg",
+      "sha256": "f87fb075b27961c59421c6c2b237ae7395dcf3fb54d06d312f135e89eb508b0e",
+      "file": "SonicLab_Flow_v0.8.3_mac_arm64_installer.dmg",
       "packageType": "dmg",
-      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.2/SonicLab_Flow_v0.8.2_mac_arm64_update.zip",
-      "zipSha256": "c90f5c6a4483d2a051af1f921bc1b356c4d93b9f47db284c84a553cd2a90085b"
+      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.3/SonicLab_Flow_v0.8.3_mac_arm64_update.zip",
+      "zipSha256": "28765785a04807af2b50ae3806ac16eb8c3958d79d33ab4e934684b27b368b5a"
     },
     "mac_x64": {
-      "version": "0.8.2",
-      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.2/SonicLab_Flow_v0.8.2_intel_mac_installer.dmg",
-      "sha256": "1b3e39745d15351c0cd674b93c8e75ab0eaedae9f1628ee4242fa25c75895c6c",
-      "file": "SonicLab_Flow_v0.8.2_intel_mac_installer.dmg",
+      "version": "0.8.3",
+      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.3/SonicLab_Flow_v0.8.3_intel_mac_installer.dmg",
+      "sha256": "771175f157e703564151400873235804f3928eda82ebaa37c60b0aa8371a1bcc",
+      "file": "SonicLab_Flow_v0.8.3_intel_mac_installer.dmg",
       "packageType": "dmg",
-      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.2/SonicLab_Flow_v0.8.2_intel_mac_update.zip",
-      "zipSha256": "1f7861047fbe0f1800ea884aa040693ab79bc5cfc24569c43c22870e0ec8b047"
+      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.3/SonicLab_Flow_v0.8.3_intel_mac_update.zip",
+      "zipSha256": "94e8b86123c1e21f3c191551c8b26a2d964528b8f9eacd3591084af7cda579a4"
     },
     "win_x64": {
-      "version": "0.8.2",
-      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.2/SonicLab_Flow_v0.8.2_windows_setup.exe",
-      "sha256": "fb123f80531bda2b7229f35b7a9e2b1e462e333c11c97c1b2ef72ec10d9dc2b7",
-      "file": "SonicLab_Flow_v0.8.2_windows_setup.exe",
+      "version": "0.8.3",
+      "url": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.3/SonicLab_Flow_v0.8.3_windows_setup.exe",
+      "sha256": "55afc8e879b86bb7c89a5bcdd1eb7b0a69213e53d0097882cbf0f2a7a7c5c437",
+      "file": "SonicLab_Flow_v0.8.3_windows_setup.exe",
       "packageType": "exe",
-      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.2/SonicLab_Flow_v0.8.2_windows_update.zip",
-      "zipSha256": "00d4b7d276f6fab7d2c4924ccadf9ee2ab59558701553dc292d96299aed7c99b"
+      "zipUrl": "https://github.com/GarryGit888/SonicLab_Flow_Updates/releases/download/v0.8.3/SonicLab_Flow_v0.8.3_windows_update.zip",
+      "zipSha256": "6644ea8c96a7f9a561cabedbdde28fe7ba9fe4c4af09a063bfb206cb50b909ff"
     }
   },
-  "publishedAt": "2026-12-11T06:32:05Z"
+  "publishedAt": "2026-12-24T14:04:58Z"
 }
